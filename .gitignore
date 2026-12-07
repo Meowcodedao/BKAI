@@ -1,3 +1,5 @@
 .vscode/
 .ipynb_checkpoints/
 __pycache__/
+.venv/
+.backup_truoc_khi_chay/
