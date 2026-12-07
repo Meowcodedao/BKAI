@@ -1,6 +1,6 @@
 # Báo cáo Buổi 3: Máy học hoạt động như thế nào?
 
-**Học viên:** Bùi Quang Triệu  
+**Học viên:** Trương Nguyễn Minh Đăng  
 **Ngày thực hiện:** 07/12/2026  
 **Nội dung:** Chạy 3 notebook của Buổi 3 và tổng hợp kết quả
 
